@@ -1,0 +1,110 @@
+.ipo-container {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.ipo-title {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.ipo-subtitle {
+  color: #555;
+}
+
+.ipo-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 15px;
+}
+
+.ipo-info {
+  margin: 10px 0 20px;
+  color: #666;
+}
+
+.ipo-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 15px;
+}
+
+.ipo-card {
+  width: 300px;
+  border-radius: 12px;
+  padding: 20px;
+  background: #fff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.ipo-header-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.ipo-img {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  background: #f8f8f8;
+  border-radius: 6px;
+  padding: 5px;
+}
+
+.ipo-name {
+  font-size: 18px;
+  margin: 0;
+  color: #004aad;
+}
+
+.ipo-info-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px 10px;
+  margin-bottom: 15px;
+}
+
+.label {
+  font-size: 12px;
+  color: #666;
+  margin: 0;
+}
+
+.value {
+  font-size: 14px;
+  font-weight: bold;
+  margin: 0;
+}
+
+.ipo-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.rhp-btn {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #004aad;
+  background: #fff;
+  color: #004aad;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.drhp-btn {
+  flex: 1;
+  padding: 8px;
+  border: none;
+  background: #e53935;
+  color: #fff;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}

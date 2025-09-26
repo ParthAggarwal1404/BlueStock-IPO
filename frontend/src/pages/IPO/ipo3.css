@@ -1,0 +1,86 @@
+.ipo-container {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  padding-top: 60px;
+}
+
+/* IPO Card Styling */
+.ipo-card {
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 10px;
+  margin: 15px 0;
+  background: #fff;
+}
+
+/* Flexbox for logo + name */
+.company-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.company-logo {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
+.company-name {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #222;
+  margin: 0;
+}
+
+/* Buttons */
+.buttons {
+  margin-top: 10px;
+}
+
+.rhp-btn, .drhp-btn {
+  background-color: #4a90e2;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  margin-right: 5px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.drhp-btn {
+  background-color: #f39c12;
+}
+
+.view-all {
+  margin-top: 15px;
+  padding: 8px 16px;
+  background: #2c3e50;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Section Layout */
+.ipo-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.ipo-news-analysis {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 30px;
+  gap: 20px;
+}
+
+.ipo-news, .ipo-analysis {
+  flex: 1;
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 10px;
+  background: #fff;
+}
